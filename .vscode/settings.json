@@ -1,0 +1,25 @@
+{
+  "editor.formatOnSave": false,
+  "editor.codeActionsOnSave": {},
+
+  "prettier.enable": false,
+  "prettier.requireConfig": false,
+
+  "eslint.enable": false,
+
+  "typescript.format.enable": false,
+  "javascript.format.enable": false,
+
+  "[typescript]": {
+    "editor.defaultFormatter": null
+  },
+  "[javascript]": {
+    "editor.defaultFormatter": null
+  },
+  "[typescriptreact]": {
+    "editor.defaultFormatter": null
+  },
+  "[javascriptreact]": {
+    "editor.defaultFormatter": null
+  }
+}
