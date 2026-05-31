@@ -2,7 +2,12 @@
 
 import Link from "next/link"
 import { Send, ArrowUpRight } from "lucide-react"
-import { BRAND_TAGLINE, CONTACTS } from "@/config/constants"
+import {
+  BRAND_TAGLINE,
+  CONTACTS,
+  DIPLOMA_VERIFY_URL,
+  LICENSE_VERIFY_URL,
+} from "@/config/constants"
 
 const navItems = [
   { href: "/", label: "Главная" },
@@ -93,8 +98,29 @@ export function Footer() {
           <p className="text-background/40 text-sm">
             © {new Date().getFullYear()} Eastern Wellness. Все права защищены.
           </p>
-          <div className="flex items-center gap-8">
-            <span className="text-background/40 text-sm">Аккредитованный специалист восточных техник оздоровления</span>
+          <div className="flex flex-col sm:flex-row sm:items-center gap-3 sm:gap-6 text-sm">
+            <span className="text-background/40">
+              Аккредитованный специалист восточных техник оздоровления
+            </span>
+            <span className="hidden sm:inline text-background/20">·</span>
+            <div className="flex flex-wrap gap-x-5 gap-y-2">
+              <a
+                href={LICENSE_VERIFY_URL}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="text-background/60 hover:text-background underline-offset-4 hover:underline transition-colors"
+              >
+                Проверить лицензию
+              </a>
+              <a
+                href={DIPLOMA_VERIFY_URL}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="text-background/60 hover:text-background underline-offset-4 hover:underline transition-colors"
+              >
+                Проверить диплом
+              </a>
+            </div>
           </div>
         </div>
       </div>

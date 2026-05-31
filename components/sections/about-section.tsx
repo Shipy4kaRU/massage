@@ -1,7 +1,7 @@
 "use client"
 
 import { AnimateOnScroll, AnimateSlideIn } from "@/components/animate-on-scroll"
-import { ACCREDITATION_TEXT } from "@/config/constants"
+import { DIPLOMA_VERIFY_URL, LICENSE_VERIFY_URL } from "@/config/constants"
 
 export function AboutSection() {
   return (
@@ -77,7 +77,27 @@ export function AboutSection() {
                     <span className="w-2 h-2 bg-accent rounded-full" />
                     <h3 className="font-serif text-lg font-medium text-foreground">Аккредитация</h3>
                   </div>
-                  <p className="text-sm text-muted-foreground pl-5">{ACCREDITATION_TEXT}</p>
+                  <p className="text-sm text-muted-foreground pl-5">
+                    Лицензия и диплом зарегистрированы в реестрах Рособрнадзора.
+                  </p>
+                  <div className="flex flex-wrap gap-x-4 gap-y-2 pl-5 pt-2">
+                    <a
+                      href={LICENSE_VERIFY_URL}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="text-sm text-primary hover:text-primary/80 underline-offset-4 hover:underline transition-colors"
+                    >
+                      Проверить лицензию
+                    </a>
+                    <a
+                      href={DIPLOMA_VERIFY_URL}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="text-sm text-primary hover:text-primary/80 underline-offset-4 hover:underline transition-colors"
+                    >
+                      Проверить диплом
+                    </a>
+                  </div>
                 </div>
                 <div className="space-y-3">
                   <div className="flex items-center gap-3">
