@@ -3,7 +3,7 @@
 import Link from "next/link";
 import { ArrowDown, Send } from "lucide-react";
 import { useEffect, useState } from "react";
-import { ACCREDITATION_TEXT, BRAND_TAGLINE, CONTACTS } from "@/config/constants";
+import { BRAND_TAGLINE, CONTACTS, HERO_DESCRIPTION } from "@/config/constants";
 
 export function HeroSection() {
   const [mounted, setMounted] = useState(false);
@@ -63,7 +63,7 @@ export function HeroSection() {
                   : "opacity-0 translate-y-8"
               }`}
             >
-              {ACCREDITATION_TEXT}
+              {HERO_DESCRIPTION}
             </p>
 
             {/* CTA Buttons */}
