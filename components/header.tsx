@@ -8,7 +8,7 @@ import { CONTACTS } from "@/config/constants"
 
 const navItems = [
   { href: "/", label: "Главная" },
-  { href: "/services", label: "Услуги" },
+  { href: "/services", label: "Массажи" },
   { href: "/training", label: "Обучение" },
   { href: "/reviews", label: "Отзывы" },
 ]

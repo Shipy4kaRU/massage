@@ -8,59 +8,234 @@ import { CONTACTS } from "@/config/constants"
 const courses = [
   {
     title: "Классический массаж",
-    description: "Массажист — востребованная и высокооплачиваемая профессия. Качественное обучение у специалиста высокого уровня — основа успешной профессиональной деятельности.",
-    duration: "2 недели",
-    hours: "40 часов",
-    price: "20 000",
+    description:
+      "Базовая программа для освоения навыков массажа. Основа для курсов «Медицинский массаж» и «Массаж в сфере эстетики».",
+    hours: "60 ак. ч.",
+    price: "18 000",
     diploma: "Настенный сертификат института",
     features: [
-      "Требования к рабочему месту массажиста",
-      "Выбор массажного стола",
-      "Эргономика работы массажиста",
-      "Этика общения c клиентами",
+      "Рабочее место и эргономика массажиста",
+      "Этика общения с клиентами",
       "Показания и противопоказания",
-      "Анатомо-физиологические основы массажа",
-      "Строение тканей, костной и мышечной систем",
-      "Приемы классического массажа",
-      "Техника массажа различных частей тела",
+      "Анатомо-физиологические основы",
+      "Приёмы и техника классического массажа",
     ],
-    level: "Начинающий",
+    level: "Базовый",
   },
   {
     title: "Массаж в сфере эстетики",
-    description: "Программа разработана на основе ФГОС по специальности 43.02.04 «Прикладная эстетика» и профессионального стандарта «Специалист по предоставлению бытовых косметических услуг».",
-    duration: "1 месяц",
-    hours: "80 часов",
-    price: "40 000",
-    diploma: "Диплом о профессиональной переподготовке",
+    description:
+      "По ФГОС 43.02.04 и профстандарту. Диплом с правом легально работать в сфере косметических услуг и массажа.",
+    hours: "288 ак. ч.",
+    price: "45 000",
+    diploma: "Диплом о переподготовке — «Специалист по массажным техникам»",
     features: [
-      "Организация деятельности массажиста",
-      "Анатомо-физиологические основы",
-      "Приемы массажа и техники выполнения",
-      "Основные виды массажа: классический, лимфодренажный, миофасциальный, триггерный",
-      "Эстетическая коррекция тела"
+      "Классический, лимфодренажный, миофасциальный массаж",
+      "Антицеллюлитный, медовый и баночный массаж",
+      "Коррекция фигуры и обёртывания",
+      "7 дней интенсивной практики",
+      "Требуется среднее/высшее образование",
     ],
-    level: "Продвинутый",
+    level: "Профессиональный",
     popular: true,
   },
   {
-    title: "Детский массаж",
-    description: "Курс направлен на изучение особенностей детского массажа при: нарушении осанки, стрессе, гиперактивности, нарушениях сна, плоскостопии.",
-    duration: "2 дня",
-    hours: "16 часов",
-    price: "24 000",
+    title: "Оздоровительный массаж для детей",
+    description:
+      "Для специалистов по эстетическим и оздоровительным видам массажа. Особенности работы со школьниками и подростками.",
+    hours: "60 ак. ч.",
+    price: "25 000",
     diploma: "Сертификат института",
     features: [
-      "Возрастные особенности развития ребенка",
-      "Анатомо-физиологические особенности",
-      "Виды детского массажа",
-      "Практика массажа различных частей тела",
-      "Профилактика плоскостопия",
-      "Работа с осанкой",
+      "Массаж детей первого года жизни",
+      "Анатомия ребёнка от 3 лет",
+      "Профилактика плоскостопия и осанки",
       "Массаж при стрессе и нарушениях сна",
-      "Практическая отработка",
+      "Развивающая гимнастика 0–12 месяцев",
     ],
-    level: "Практикующим",
+    level: "Дополнительный",
+  },
+  {
+    title: "Детский массаж",
+    description:
+      "Для специалистов с медицинским образованием и родителей. Особенности массажа младенцев и работа с детскими патологиями.",
+    hours: "60 ак. ч.",
+    price: "25 000",
+    diploma: "Сертификат или удостоверение о повышении квалификации",
+    features: [
+      "Анатомия ребёнка от рождения до 12 месяцев",
+      "Оценка физического и нервно-психического развития",
+      "Массаж при кривошее, дисплазии, недоношенности",
+      "Фитбол-гимнастика и ЛФК",
+      "Работа над ошибками в упражнениях",
+    ],
+    level: "Медицинский",
+  },
+  {
+    title: "Ручная коррекция фигуры",
+    description:
+      "5 техник без хирургии: исправление форм, линий и пропорций тела. Направлен на наследственные особенности фигуры.",
+    hours: "60 ак. ч.",
+    price: "30 000",
+    diploma: "Сертификат института",
+    features: [
+      "Ручной, лимфодренажный и скульптурирующий массаж",
+      "Баночный и медовый массаж",
+      "Показания и противопоказания",
+      "Теория и практика всех техник",
+    ],
+    level: "Эстетика",
+  },
+  {
+    title: "Спортивный массаж",
+    description:
+      "Комплексное воздействие на мышцы, связки и сухожилия спортсмена для снижения травматизма и улучшения показателей.",
+    hours: "60 ак. ч.",
+    price: "27 000",
+    diploma: "Сертификат по программе «Спортивный массаж»",
+    features: [
+      "Виды и подвиды спортивного массажа",
+      "Классические приёмы и силовые техники",
+      "ПИР, стретчинг, активно-пассивные движения",
+      "Показания и противопоказания",
+    ],
+    level: "Спорт",
+  },
+  {
+    title: "Лимфодренажный массаж",
+    description:
+      "Анатомия лимфатической системы, помпаж, техника «волна» и быстрое включение лимфы лица и тела.",
+    hours: "8 ак. ч.",
+    price: "14 500",
+    diploma: "Настенный сертификат установленного образца",
+    features: [
+      "Анатомия лимфатической системы",
+      "Адаптационные техники и помпаж",
+      "Техника «волна»",
+      "Показания и противопоказания",
+    ],
+    level: "Интенсив",
+  },
+  {
+    title: "Массаж Гуаша лица и тела",
+    description:
+      "Китайская техника скребка: омоложение, лимфодренаж, снятие отёков и мышечных спазмов лица и спины.",
+    hours: "8 ак. ч.",
+    price: "14 500",
+    diploma: "Настенный сертификат установленного образца",
+    features: [
+      "Выбор скребков и основы Гуаша",
+      "Анатомия зон лица и спины",
+      "Практика: лицо и спина",
+      "Точечный и лимфодренажный массаж лица",
+    ],
+    level: "Интенсив",
+  },
+  {
+    title: "Огненный массаж",
+    description:
+      "Древняя практика тибетской медицины: безопасная работа с огнём, ароматерапия и интеграция в SPA-программы.",
+    hours: "8 ак. ч.",
+    price: "14 500",
+    diploma: "Сертификат по программе «Огненный массаж»",
+    features: [
+      "История и воздействие на организм",
+      "Техника безопасности и контроль нагрева",
+      "Аромамасла, травы и материалы",
+      "Отработка всех этапов процедуры",
+    ],
+    level: "Интенсив",
+  },
+  {
+    title: "Висцеральные практики",
+    description:
+      "Ознакомительный курс об основах висцеральных техник. Медицинский висцеральный массаж — только по назначению врача.",
+    hours: "30 ак. ч.",
+    price: "26 000",
+    diploma: "Сертификат института",
+    features: [
+      "Анатомия ЖКТ и точки воздействия",
+      "Показания и противопоказания",
+      "Техники работы с диафрагмой",
+      "Пальпаторная оценка дисфункций",
+      "Мастер-класс с практикой",
+    ],
+    level: "Ознакомительный",
+  },
+  {
+    title: "Хиджама",
+    description:
+      "Вакуумное кровопускание: оздоровление тела, косметологическая хиджама лица, постановка банок по точкам.",
+    hours: "8 ак. ч.",
+    price: "14 500",
+    diploma: "Сертификат института",
+    features: [
+      "Показания, противопоказания и первая помощь",
+      "Точки постановки банок",
+      "Косметологическая хиджама",
+      "Практика на макетах и моделях",
+    ],
+    level: "Интенсив",
+  },
+  {
+    title: "Фейслифтинг",
+    description:
+      "Акупунктурное омоложение: иглы на биологически активных точках лица для подтяжки и стимуляции коллагена.",
+    hours: "8 ак. ч.",
+    price: "20 000",
+    diploma: "Сертификат института",
+    features: [
+      "Теория У-Син, каналы и меридианы",
+      "Работа с морщинами, птозом и отёчностью",
+      "Выбор игл и глубина введения",
+      "Сочетание с Гуаша и акупрессурой",
+    ],
+    level: "Косметология",
+  },
+  {
+    title: "Постизометрическая релаксация",
+    description:
+      "Основы мягкой мануальной техники и ПИР для снятия мышечных блоков в спине, шее и конечностях.",
+    hours: "8 ак. ч.",
+    price: "25 000",
+    diploma: "Сертификат института",
+    features: [
+      "Базовые принципы постизометрической релаксации",
+      "Блок 1: плечевой пояс, шея, передняя поверхность",
+      "Блок 2: спина, таз, нижние конечности",
+      "Для специалистов с мед. образованием и без",
+    ],
+    level: "Мануальная терапия",
+  },
+  {
+    title: "38 волшебных точек",
+    description:
+      "Точечное воздействие для быстрого снятия боли: шея, спина, суставы, головные боли, стресс и другие состояния.",
+    hours: "8 ак. ч.",
+    price: "25 000",
+    diploma: "Сертификат института",
+    features: [
+      "38 точек при различных болях",
+      "Шея, плечи, поясница, колени",
+      "Мигрень, бессонница, усталость",
+      "Практическая отработка на моделях",
+    ],
+    level: "Интенсив",
+  },
+  {
+    title: "Иглоукалывание в телесной практике",
+    description:
+      "Акупунктура, моксотерапия и акупрессура: развитие базовых знаний и навыков рефлексотерапевтического воздействия.",
+    hours: "60 ак. ч.",
+    price: "27 000",
+    diploma: "Сертификат института",
+    features: [
+      "Принципы акупрессуры и акупунктуры",
+      "Моксотерапия в сочетании с иглами",
+      "Анатомические основы рефлексотерапии",
+      "Практика постановки игл",
+    ],
+    level: "Восточная медицина",
   },
 ]
 
@@ -108,14 +283,14 @@ export default function TrainingPage() {
 
               <AnimateOnScroll delay={100}>
                 <h1 className="font-serif text-5xl md:text-6xl lg:text-7xl font-medium leading-[0.95] tracking-tight mb-8">
-                  Станьте <span className="text-primary">мастером</span>
+                  Виды <span className="text-primary">массажа</span> и цены
                 </h1>
               </AnimateOnScroll>
 
               <AnimateOnScroll delay={200}>
                 <p className="text-xl text-muted-foreground leading-relaxed max-w-lg">
-                  Обучаю техникам восточной медицины с нуля. Получите знания, практику 
-                  и официальный диплом для профессиональной деятельности.
+                  15 программ обучения — от базового классического массажа до
+                  восточных практик. Официальные документы и практика с первого занятия.
                 </p>
               </AnimateOnScroll>
             </div>
@@ -143,8 +318,8 @@ export default function TrainingPage() {
       </section>
 
       {/* Courses */}
-      <section className="py-20 lg:py-32">
-        <div className="max-w-7xl mx-auto px-6 lg:px-12">
+      <section className="py-20 lg:py-32 overflow-x-hidden">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-12">
           <AnimateOnScroll>
             <div className="text-center mb-16">
               <h2 className="font-serif text-4xl md:text-5xl font-medium mb-4">
@@ -156,80 +331,61 @@ export default function TrainingPage() {
             </div>
           </AnimateOnScroll>
 
-          <div className="grid lg:grid-cols-3 gap-px bg-border">
+          <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-px bg-border min-w-0">
             {courses.map((course, index) => (
-              <AnimateOnScroll key={index} delay={index * 100}>
-                <div className={`bg-background p-8 lg:p-10 h-full flex flex-col relative ${
-                  course.popular ? "lg:-my-6 lg:py-16 bg-foreground text-background" : ""
-                }`}>
-                  {course.popular && (
-                    <span className="absolute top-6 right-6 text-xs uppercase tracking-widest text-primary">
-                      Рекомендуем
+              <AnimateOnScroll key={index} delay={(index % 3) * 100} className="min-w-0 h-full">
+                <div className="bg-background p-5 sm:p-8 lg:p-10 h-full min-w-0 flex flex-col ring-1 ring-inset ring-transparent hover:ring-primary/20 transition-shadow">
+                  <div className="flex items-start justify-between gap-3 mb-4 sm:mb-6">
+                    <span className="text-xs uppercase tracking-widest text-muted-foreground min-w-0 break-words">
+                      {course.level}
                     </span>
-                  )}
-                  
-                  <span className={`text-xs uppercase tracking-widest mb-6 ${
-                    course.popular ? "text-background/50" : "text-muted-foreground"
-                  }`}>
-                    {course.level}
-                  </span>
-                  
-                  <h3 className={`font-serif text-3xl font-medium mb-4 ${
-                    course.popular ? "text-background" : "text-foreground"
-                  }`}>
+                    {course.popular && (
+                      <span className="text-[10px] sm:text-xs uppercase tracking-widest text-primary font-medium shrink-0">
+                        Рекомендуем
+                      </span>
+                    )}
+                  </div>
+
+                  <h3 className="font-serif text-xl sm:text-2xl lg:text-3xl font-medium mb-3 sm:mb-4 text-foreground break-words">
                     {course.title}
                   </h3>
-                  
-                  <p className={`leading-relaxed mb-8 ${
-                    course.popular ? "text-background/70" : "text-muted-foreground"
-                  }`}>
+
+                  <p className="leading-relaxed mb-4 sm:mb-6 text-muted-foreground text-sm lg:text-base break-words">
                     {course.description}
                   </p>
-                  
-                  <div className={`flex gap-6 text-sm mb-8 ${
-                    course.popular ? "text-background/60" : "text-muted-foreground"
-                  }`}>
-                    <span>{course.duration}</span>
-                    <span>{course.hours}</span>
-                  </div>
-                  
-                  <div className="flex-grow">
-                    <ul className="space-y-3 mb-8">
+
+                  <p className="text-sm mb-4 sm:mb-6 text-muted-foreground">
+                    {course.hours}
+                  </p>
+
+                  <div className="flex-grow min-w-0">
+                    <ul className="space-y-2 sm:space-y-2.5 mb-6 sm:mb-8">
                       {course.features.map((feature, i) => (
-                        <li key={i} className={`flex items-center gap-3 ${
-                          course.popular ? "text-background/80" : "text-muted-foreground"
-                        }`}>
-                          <Check className={`w-4 h-4 ${course.popular ? "text-primary" : "text-primary"}`} />
-                          <span>{feature}</span>
+                        <li key={i} className="flex items-start gap-2.5 sm:gap-3 text-muted-foreground text-sm min-w-0">
+                          <Check className="w-4 h-4 text-primary shrink-0 mt-0.5" />
+                          <span className="min-w-0 break-words">{feature}</span>
                         </li>
                       ))}
                     </ul>
                   </div>
-                  
-                  <div className="pt-8 border-t border-border space-y-6">
-                    <div className="flex items-center gap-3">
-                      <Award className={`w-5 h-5 ${course.popular ? "text-primary" : "text-primary"}`} />
-                      <span className={course.popular ? "text-background/80" : "text-muted-foreground"}>
+
+                  <div className="pt-6 sm:pt-8 border-t border-border space-y-4 sm:space-y-6">
+                    <div className="flex items-start gap-2.5 sm:gap-3 min-w-0">
+                      <Award className="w-5 h-5 text-primary shrink-0 mt-0.5" />
+                      <span className="text-muted-foreground text-sm leading-snug min-w-0 break-words">
                         {course.diploma}
                       </span>
                     </div>
-                    
-                    <div className="flex items-end justify-between">
-                      <p className={`font-serif text-3xl font-medium ${
-                        course.popular ? "text-background" : "text-foreground"
-                      }`}>
-                        {course.price} <span className={`text-lg ${
-                          course.popular ? "text-background/60" : "text-muted-foreground"
-                        }`}>руб.</span>
+
+                    <div className="flex items-end justify-between gap-3 sm:gap-4 min-w-0">
+                      <p className="font-serif text-2xl sm:text-3xl font-medium text-foreground min-w-0 break-words">
+                        {course.price}{" "}
+                        <span className="text-base sm:text-lg text-muted-foreground">руб.</span>
                       </p>
                       <Link
                         href={`https://t.me/${CONTACTS.telegram}`}
                         target="_blank"
-                        className={`w-12 h-12 rounded-lg flex items-center justify-center transition-all duration-300 hover:scale-105 ${
-                          course.popular 
-                            ? "bg-primary text-primary-foreground hover:bg-primary/90" 
-                            : "bg-foreground text-background hover:bg-primary"
-                        }`}
+                        className="w-12 h-12 rounded-lg flex items-center justify-center transition-all duration-300 hover:scale-105 bg-foreground text-background hover:bg-primary shrink-0"
                       >
                         <ArrowRight className="w-5 h-5" />
                       </Link>

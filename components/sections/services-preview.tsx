@@ -3,27 +3,7 @@
 import Link from "next/link"
 import { ArrowRight } from "lucide-react"
 import { AnimateOnScroll } from "@/components/animate-on-scroll"
-
-const services = [
-  {
-    title: "Классический массаж",
-    description: "Традиционные техники для снятия напряжения и восстановления мышц",
-    duration: "60-90 мин",
-    href: "/services"
-  },
-  {
-    title: "Точечный массаж",
-    description: "Воздействие на биологически активные точки для восстановления энергии",
-    duration: "45-60 мин",
-    href: "/services"
-  },
-  {
-    title: "Лечебный массаж спины",
-    description: "Специализированная работа с позвоночником и мышцами спины",
-    duration: "60-90 мин",
-    href: "/services"
-  },
-]
+import { featuredServices } from "@/lib/massage-services"
 
 export function ServicesPreview() {
   return (
@@ -36,7 +16,7 @@ export function ServicesPreview() {
               <div className="inline-flex items-center gap-3">
                 <span className="w-12 h-px bg-primary" />
                 <span className="text-sm uppercase tracking-[0.2em] text-primary font-medium">
-                  Услуги
+                  Массажи
                 </span>
               </div>
             </AnimateOnScroll>
@@ -49,7 +29,7 @@ export function ServicesPreview() {
           </div>
 
           <AnimateOnScroll delay={200}>
-            <Link 
+            <Link
               href="/services"
               className="group inline-flex items-center gap-3 text-foreground hover:text-primary transition-colors duration-300"
             >
@@ -59,12 +39,12 @@ export function ServicesPreview() {
           </AnimateOnScroll>
         </div>
 
-        {/* Services Grid */}
+        {/* Featured services */}
         <div className="grid md:grid-cols-3 gap-px bg-border">
-          {services.map((service, index) => (
-            <AnimateOnScroll key={index} delay={index * 100}>
-              <Link 
-                href={service.href}
+          {featuredServices.map((service, index) => (
+            <AnimateOnScroll key={service.title} delay={index * 100}>
+              <Link
+                href="/services"
                 className="group block bg-background p-8 lg:p-10 hover:bg-secondary transition-colors duration-500 h-full"
               >
                 <div className="flex flex-col h-full">
@@ -74,19 +54,23 @@ export function ServicesPreview() {
                     </span>
                     <ArrowRight className="w-5 h-5 text-muted-foreground opacity-0 group-hover:opacity-100 group-hover:translate-x-1 transition-all duration-300" />
                   </div>
-                  
+
                   <h3 className="font-serif text-2xl font-medium text-foreground mb-4 group-hover:text-primary transition-colors duration-300">
                     {service.title}
                   </h3>
-                  
-                  <p className="text-muted-foreground leading-relaxed mb-8 flex-grow">
+
+                  <p className="text-muted-foreground leading-relaxed mb-8 grow text-sm">
                     {service.description}
                   </p>
-                  
-                  <div className="pt-6 border-t border-border">
-                    <span className="text-sm uppercase tracking-wider text-muted-foreground">
-                      {service.duration}
-                    </span>
+
+                  <div className="pt-6 border-t border-border flex items-end justify-between gap-4">
+                    <div>
+                      <p className="text-sm text-muted-foreground mb-1">{service.duration}</p>
+                      <p className="font-serif text-2xl font-medium text-foreground">
+                        {service.price}{" "}
+                        <span className="text-base text-muted-foreground">руб.</span>
+                      </p>
+                    </div>
                   </div>
                 </div>
               </Link>
