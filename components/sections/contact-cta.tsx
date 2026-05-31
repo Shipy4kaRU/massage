@@ -45,7 +45,7 @@ export function ContactCta() {
         <div className="max-w-3xl mx-auto text-center space-y-10">
           <AnimateOnScroll>
             <h2 className="font-serif text-4xl md:text-5xl lg:text-6xl font-medium text-primary-foreground leading-[1.1] text-balance">
-              Готовы начать путь к здоровью?
+              Готовы начать путь к гармонии?
             </h2>
           </AnimateOnScroll>
 

@@ -2,7 +2,7 @@
 
 import Link from "next/link"
 import { Send, ArrowUpRight } from "lucide-react"
-import { CONTACTS } from "@/config/constants"
+import { BRAND_TAGLINE, CONTACTS } from "@/config/constants"
 
 const navItems = [
   { href: "/", label: "Главная" },
@@ -26,8 +26,7 @@ export function Footer() {
               </span>
             </Link>
             <p className="text-background/60 text-lg leading-relaxed max-w-md">
-              Искусство восточной медицины для вашего здоровья и гармонии. 
-              Традиционные техники в современном исполнении.
+              {BRAND_TAGLINE}. Традиционные техники в современном исполнении.
             </p>
             
             {/* CTA */}
@@ -95,7 +94,7 @@ export function Footer() {
             © {new Date().getFullYear()} Eastern Wellness. Все права защищены.
           </p>
           <div className="flex items-center gap-8">
-            <span className="text-background/40 text-sm">Аккредитованный специалист</span>
+            <span className="text-background/40 text-sm">Аккредитованный специалист восточных техник оздоровления</span>
           </div>
         </div>
       </div>

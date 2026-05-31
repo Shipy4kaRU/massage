@@ -53,7 +53,7 @@ export default function ServicesPage() {
             <AnimateOnScroll delay={200}>
               <p className="text-xl text-muted-foreground leading-relaxed max-w-xl">
                 Классические, восточные и эстетические техники — подберу программу
-                под ваши задачи и состояние здоровья.
+                под ваши задачи и самочувствие.
               </p>
             </AnimateOnScroll>
           </div>

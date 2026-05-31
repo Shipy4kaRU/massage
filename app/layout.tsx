@@ -1,4 +1,5 @@
 import type { Metadata } from 'next'
+import { ACCREDITATION_TEXT, BRAND_TAGLINE } from '@/config/constants'
 import { Playfair_Display, Inter } from 'next/font/google'
 import { Analytics } from '@vercel/analytics/next'
 import './globals.css'
@@ -17,8 +18,8 @@ const inter = Inter({
 });
 
 export const metadata: Metadata = {
-  title: 'Восточная медицина | Массаж и обучение',
-  description: 'Специализированный аккредитованный специалист восточной медицины. Массаж, восстановление здоровья спины, обучение массажным техникам.',
+  title: `${BRAND_TAGLINE} | Массаж и обучение`,
+  description: `${ACCREDITATION_TEXT} Массаж, восстановление комфорта спины, обучение массажным техникам.`,
   icons: {
     icon: [
       {

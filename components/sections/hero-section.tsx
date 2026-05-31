@@ -3,7 +3,7 @@
 import Link from "next/link";
 import { ArrowDown, Send } from "lucide-react";
 import { useEffect, useState } from "react";
-import { CONTACTS } from "@/config/constants";
+import { ACCREDITATION_TEXT, BRAND_TAGLINE, CONTACTS } from "@/config/constants";
 
 export function HeroSection() {
   const [mounted, setMounted] = useState(false);
@@ -37,8 +37,8 @@ export function HeroSection() {
               }`}
             >
               <span className="w-12 h-px bg-primary" />
-              <span className="text-sm uppercase tracking-[0.2em] text-primary font-medium">
-                Восточная медицина
+              <span className="text-xs sm:text-sm uppercase tracking-[0.15em] text-primary font-medium max-w-md leading-relaxed">
+                {BRAND_TAGLINE}
               </span>
             </div>
 
@@ -51,7 +51,7 @@ export function HeroSection() {
               }`}
             >
               <span className="block text-foreground">Искусство</span>
-              <span className="block text-foreground/80">исцеления</span>
+              <span className="block text-foreground/80">гармонии</span>
               <span className="block text-gradient">тела и духа</span>
             </h1>
 
@@ -63,8 +63,7 @@ export function HeroSection() {
                   : "opacity-0 translate-y-8"
               }`}
             >
-              Аккредитованный специалист восточной медицины. Возвращаю здоровье
-              спине через традиционные техники массажа и холистический подход.
+              {ACCREDITATION_TEXT}
             </p>
 
             {/* CTA Buttons */}
@@ -138,7 +137,7 @@ export function HeroSection() {
                 {/* Placeholder for your photo - replace src with your image */}
                 <img
                   src="/images/massage-hero.jpg"
-                  alt="Восточная медицина и массаж"
+                  alt="Восточные оздоровительные практики и массаж"
                   className="w-full h-full object-cover"
                 />
                 {/* Overlay with text - remove this when you add your photo */}
@@ -183,10 +182,10 @@ export function HeroSection() {
                   </svg>
                 </div>
                 <div>
-                  <p className="font-serif text-lg font-medium text-foreground">
-                    Аккредитованный
+                  <p className="font-serif text-sm font-medium text-foreground leading-snug">
+                    Аккредитованный специалист
                   </p>
-                  <p className="text-sm text-muted-foreground">специалист</p>
+                  <p className="text-xs text-muted-foreground">восточных техник оздоровления</p>
                 </div>
               </div>
             </div>

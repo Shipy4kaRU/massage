@@ -1,6 +1,7 @@
 "use client"
 
 import { AnimateOnScroll, AnimateSlideIn } from "@/components/animate-on-scroll"
+import { ACCREDITATION_TEXT } from "@/config/constants"
 
 export function AboutSection() {
   return (
@@ -49,15 +50,15 @@ export function AboutSection() {
 
             <AnimateOnScroll delay={100}>
               <h2 className="font-serif text-4xl md:text-5xl lg:text-6xl font-medium leading-[1.1] tracking-tight text-balance">
-                Путь к искусству <span className="text-primary">восточной медицины</span>
+                Путь к искусству <span className="text-primary">восточных оздоровительных практик</span>
               </h2>
             </AnimateOnScroll>
 
             <AnimateOnScroll delay={200}>
               <p className="text-lg text-muted-foreground leading-relaxed">
-                Моё знакомство с восточной медициной началось более десяти лет назад. 
+                Моё знакомство с восточными оздоровительными практиками началось более десяти лет назад. 
                 За это время я прошла обучение у признанных мастеров, получила международные 
-                сертификаты и помогла тысячам людей обрести здоровье и гармонию тела.
+                сертификаты и помогла тысячам людей обрести гармонию тела и духа.
               </p>
             </AnimateOnScroll>
 
@@ -76,7 +77,7 @@ export function AboutSection() {
                     <span className="w-2 h-2 bg-accent rounded-full" />
                     <h3 className="font-serif text-lg font-medium text-foreground">Аккредитация</h3>
                   </div>
-                  <p className="text-sm text-muted-foreground pl-5">Международный сертификат специалиста восточной медицины</p>
+                  <p className="text-sm text-muted-foreground pl-5">{ACCREDITATION_TEXT}</p>
                 </div>
                 <div className="space-y-3">
                   <div className="flex items-center gap-3">
