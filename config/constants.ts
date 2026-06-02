@@ -1,7 +1,6 @@
 export const CONTACTS = {
   phone: "+79376059000",
-  email: "ninakh_2025@mail.ru",
-  address: "Астрахань, ул. Савушкина, 2, помещение 3A",
+  address: "Астрахань, ул. Савушкина, 2Д",
   max: "https://max.ru/u/f9LHodD0cOIm-rAiTC4WnHdiH2HneapwJ5VOoI1D-GQq7kq2Dj9Ts0Eupww",
 }
 

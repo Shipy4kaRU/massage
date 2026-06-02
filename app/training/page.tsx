@@ -3,6 +3,10 @@
 import Link from "next/link"
 import { Send, ArrowRight, Check, Award, Users, BookOpen } from "lucide-react"
 import { AnimateOnScroll } from "@/components/animate-on-scroll"
+import {
+  CertificatePreviewDialog,
+  CertificatePreviewTrigger,
+} from "@/components/certificate-preview-dialog"
 import { CONTACTS } from "@/config/constants"
 
 const courses = [
@@ -370,12 +374,12 @@ export default function TrainingPage() {
                   </div>
 
                   <div className="pt-6 sm:pt-8 border-t border-border space-y-4 sm:space-y-6">
-                    <div className="flex items-start gap-2.5 sm:gap-3 min-w-0">
-                      <Award className="w-5 h-5 text-primary shrink-0 mt-0.5" />
-                      <span className="text-muted-foreground text-sm leading-snug min-w-0 break-words">
-                        {course.diploma}
-                      </span>
-                    </div>
+                    <CertificatePreviewDialog diploma={course.diploma}>
+                      <div className="flex items-start gap-2.5 sm:gap-3 min-w-0 w-full">
+                        <Award className="w-5 h-5 text-primary shrink-0 mt-0.5" />
+                        <CertificatePreviewTrigger diploma={course.diploma} />
+                      </div>
+                    </CertificatePreviewDialog>
 
                     <div className="flex items-end justify-between gap-3 sm:gap-4 min-w-0">
                       <p className="font-serif text-2xl sm:text-3xl font-medium text-foreground min-w-0 break-words">

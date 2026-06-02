@@ -78,12 +78,6 @@ export function Footer() {
               >
                 {CONTACTS.phone}
               </a>
-              <a 
-                href={`mailto:${CONTACTS.email}`}
-                className="block text-lg text-background/70 hover:text-background transition-colors duration-300"
-              >
-                {CONTACTS.email}
-              </a>
               <p className="text-lg text-background/70">
                 {CONTACTS.address}
               </p>
