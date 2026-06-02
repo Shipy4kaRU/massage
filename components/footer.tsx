@@ -36,14 +36,14 @@ export function Footer() {
             
             {/* CTA */}
             <Link
-              href={`https://t.me/${CONTACTS.telegram}`}
+              href={CONTACTS.max}
               target="_blank"
               className="group inline-flex items-center gap-3 text-background hover:text-accent transition-colors duration-300"
             >
               <span className="w-12 h-12 rounded-full border border-background/30 flex items-center justify-center group-hover:border-accent group-hover:bg-accent transition-all duration-300">
                 <Send className="w-5 h-5 group-hover:text-foreground" />
               </span>
-              <span className="text-lg">Написать в Telegram</span>
+              <span className="text-lg">Написать в MAX</span>
             </Link>
           </div>
 

@@ -383,7 +383,7 @@ export default function TrainingPage() {
                         <span className="text-base sm:text-lg text-muted-foreground">руб.</span>
                       </p>
                       <Link
-                        href={`https://t.me/${CONTACTS.telegram}`}
+                        href={CONTACTS.max}
                         target="_blank"
                         className="w-12 h-12 rounded-lg flex items-center justify-center transition-all duration-300 hover:scale-105 bg-foreground text-background hover:bg-primary shrink-0"
                       >
@@ -437,7 +437,7 @@ export default function TrainingPage() {
                 Напишите мне, и я подробно расскажу о программах обучения и помогу выбрать подходящий курс.
               </p>
               <Link
-                href={`https://t.me/${CONTACTS.telegram}`}
+                href={CONTACTS.max}
                 target="_blank"
                 className="inline-flex items-center gap-3 px-8 py-5 bg-primary-foreground text-primary rounded-lg text-sm uppercase tracking-widest transition-all duration-300 hover:bg-background hover:shadow-2xl hover:-translate-y-0.5"
               >

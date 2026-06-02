@@ -231,7 +231,7 @@ export default function ReviewsPage() {
               </p>
               <div className="flex flex-col sm:flex-row gap-4 justify-center">
                 <Link
-                  href={`https://t.me/${CONTACTS.telegram}`}
+                  href={CONTACTS.max}
                   target="_blank"
                   className="inline-flex items-center justify-center gap-3 px-8 py-5 bg-primary-foreground text-primary rounded-lg text-sm uppercase tracking-widest transition-all duration-300 hover:bg-background hover:shadow-2xl hover:-translate-y-0.5"
                 >

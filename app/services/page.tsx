@@ -98,7 +98,7 @@ export default function ServicesPage() {
                         </p>
                       </div>
                       <Link
-                        href={`https://t.me/${CONTACTS.telegram}`}
+                        href={CONTACTS.max}
                         target="_blank"
                         className="w-12 h-12 bg-primary text-primary-foreground rounded-lg flex items-center justify-center hover:bg-primary/90 hover:scale-105 transition-all duration-300 shrink-0"
                         aria-label={`Записаться: ${service.title}`}
@@ -189,7 +189,7 @@ export default function ServicesPage() {
                 Напишите мне, расскажите о своих симптомах, и я подберу оптимальную программу.
               </p>
               <Link
-                href={`https://t.me/${CONTACTS.telegram}`}
+                href={CONTACTS.max}
                 target="_blank"
                 className="inline-flex items-center gap-3 px-8 py-4 bg-primary text-primary-foreground rounded-lg text-sm uppercase tracking-widest transition-all duration-300 hover:bg-primary/90 hover:shadow-lg hover:shadow-primary/25 hover:-translate-y-0.5"
               >

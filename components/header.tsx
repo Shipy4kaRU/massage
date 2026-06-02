@@ -75,7 +75,7 @@ export function Header() {
 
           {/* CTA Button */}
           <Link
-            href={`https://t.me/${CONTACTS.telegram}`}
+            href={CONTACTS.max}
             target="_blank"
             className="hidden md:flex items-center gap-2 px-6 py-3 bg-primary text-primary-foreground rounded-lg text-sm uppercase tracking-widest transition-all duration-300 hover:bg-primary/90 hover:shadow-lg hover:shadow-primary/25 hover:-translate-y-0.5"
           >
@@ -123,7 +123,7 @@ export function Header() {
             </Link>
           ))}
           <Link
-            href={`https://t.me/${CONTACTS.telegram}`}
+            href={CONTACTS.max}
             target="_blank"
             onClick={() => setIsOpen(false)}
             className="mt-8 px-8 py-4 bg-primary text-primary-foreground rounded-lg uppercase tracking-widest transition-all duration-500"
