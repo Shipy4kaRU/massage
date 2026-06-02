@@ -1,5 +1,6 @@
 "use client"
 
+import Image from "next/image"
 import { AnimateOnScroll, AnimateSlideIn } from "@/components/animate-on-scroll"
 import { DIPLOMA_VERIFY_URL, LICENSE_VERIFY_URL } from "@/config/constants"
 
@@ -10,19 +11,16 @@ export function AboutSection() {
         <div className="grid lg:grid-cols-2 gap-16 lg:gap-24 items-center">
           {/* Image Side */}
           <AnimateSlideIn direction="left">
-            <div className="relative">
-              {/* Main Image */}
-              <div className="relative aspect-square overflow-hidden bg-muted rounded-lg">
-                <div className="w-full h-full flex items-center justify-center">
-                  <div className="text-center space-y-4 p-8">
-                    <div className="w-20 h-20 mx-auto rounded-full bg-foreground/10 flex items-center justify-center">
-                      <svg className="w-10 h-10 text-foreground/40" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5">
-                        <circle cx="12" cy="8" r="4" />
-                        <path d="M4 20c0-4 4-6 8-6s8 2 8 6" />
-                      </svg>
-                    </div>
-                    <p className="text-muted-foreground text-sm uppercase tracking-wider">Фото специалиста</p>
-                  </div>
+            <div className="relative w-full max-w-sm sm:max-w-md lg:max-w-none mx-auto lg:mx-0">
+              <div className="relative aspect-square overflow-hidden bg-muted/80 rounded-lg shadow-md ring-1 ring-border/40">
+                <div className="absolute inset-4 sm:inset-6">
+                  <Image
+                    src="/images/mini-me.webp"
+                    alt="Фото специалиста"
+                    fill
+                    className="object-contain"
+                    sizes="(max-width: 640px) 85vw, (max-width: 1024px) 45vw, 28rem"
+                  />
                 </div>
               </div>
 

@@ -1,5 +1,6 @@
 "use client";
 
+import Image from "next/image";
 import Link from "next/link";
 import { ArrowDown, Send } from "lucide-react";
 import { useEffect, useState } from "react";
@@ -131,39 +132,22 @@ export function HeroSection() {
               mounted ? "opacity-100 translate-x-0" : "opacity-0 translate-x-12"
             }`}
           >
-            <div className="relative aspect-[3/4] overflow-hidden rounded-2xl">
-              {/* Main Image Container */}
+            <div className="relative w-full max-w-md mx-auto lg:max-w-none lg:mx-0">
+              <div className="relative aspect-[3/4] overflow-hidden rounded-2xl shadow-lg ring-1 ring-border/40">
               <div className="absolute inset-0 bg-secondary">
-                {/* Placeholder for your photo - replace src with your image */}
-                <img
-                  src="/images/massage-hero.jpg"
-                  alt="Восточные оздоровительные практики и массаж"
-                  className="w-full h-full object-cover"
+                <Image
+                  src="/images/me.webp"
+                  alt="Специалист по восточным оздоровительным практикам и массажу"
+                  fill
+                  priority
+                  className="object-cover object-[center_22%] sm:object-center"
+                  sizes="(max-width: 640px) 85vw, (max-width: 1024px) 45vw, 32rem"
                 />
-                {/* Overlay with text - remove this when you add your photo */}
-                <div className="absolute inset-0 bg-foreground/40 flex items-center justify-center">
-                  <div className="text-center space-y-4 p-8">
-                    <div className="w-24 h-24 mx-auto rounded-full bg-background/20 backdrop-blur flex items-center justify-center">
-                      <svg
-                        className="w-12 h-12 text-background"
-                        viewBox="0 0 24 24"
-                        fill="none"
-                        stroke="currentColor"
-                        strokeWidth="1.5"
-                      >
-                        <circle cx="12" cy="8" r="4" />
-                        <path d="M4 20c0-4 4-6 8-6s8 2 8 6" />
-                      </svg>
-                    </div>
-                    <p className="text-background text-sm uppercase tracking-wider font-medium">
-                      Ваше фото
-                    </p>
-                  </div>
-                </div>
               </div>
 
               {/* Decorative Frame */}
               <div className="absolute -top-4 -right-4 w-full h-full border-2 border-accent/30 rounded-lg pointer-events-none" />
+              </div>
             </div>
 
             {/* Floating Badge */}
