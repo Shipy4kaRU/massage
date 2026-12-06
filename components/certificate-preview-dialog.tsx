@@ -11,8 +11,8 @@ import {
 
 export function getDocumentImagePath(diplomaText: string): string {
   return /диплом/i.test(diplomaText)
-    ? "/images/diploma.webp"
-    : "/images/cert.webp"
+    ? "./images/diploma.webp"
+    : "./images/cert.webp"
 }
 
 function getDocumentLabel(diplomaText: string): string {

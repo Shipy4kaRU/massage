@@ -15,7 +15,7 @@ export function AboutSection() {
               <div className="relative aspect-square overflow-hidden bg-muted/80 rounded-lg shadow-md ring-1 ring-border/40">
                 <div className="absolute inset-4 sm:inset-6">
                   <Image
-                    src="/images/mini-me.webp"
+                    src="./images/mini-me.webp"
                     alt="Фото специалиста"
                     fill
                     className="object-contain"

@@ -136,7 +136,7 @@ export function HeroSection() {
               <div className="relative aspect-[3/4] overflow-hidden rounded-2xl shadow-lg ring-1 ring-border/40">
               <div className="absolute inset-0 bg-secondary">
                 <Image
-                  src="/images/me.webp"
+                  src="./images/me.webp"
                   alt="Специалист по восточным оздоровительным практикам и массажу"
                   fill
                   priority
