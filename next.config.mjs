@@ -2,7 +2,6 @@
 const nextConfig = {
   output: 'export',
   basePath: '/eastwell',
-  assetPrefix: './',
   typescript: {
     ignoreBuildErrors: true,
   },
