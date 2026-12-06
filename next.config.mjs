@@ -1,7 +1,7 @@
 /** @type {import('next').NextConfig} */
 const nextConfig = {
   output: 'export',
-  basePath: '/eastwell',
+  basePath: '/massage',
   typescript: {
     ignoreBuildErrors: true,
   },
